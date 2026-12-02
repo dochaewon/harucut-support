@@ -22,62 +22,202 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffb48a">
+<meta name="theme-color" content="#fffaf4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121010" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
 <link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preload" as="image" href="../img/ja-01.webp">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MobileApplication", "name": "HaruCut", "operatingSystem": "iOS", "applicationCategory": "MultimediaApplication", "description": "シャッター1回で2秒。クリップは日付ごとに集まり、ボタンひとつでタイムスタンプ入りのVlogに。登録不要のiPhone向け動画日記アプリ。", "url": "https://dochaewon.github.io/harucut-support/ja/", "image": "https://dochaewon.github.io/harucut-support/img/icon-512.png", "installUrl": "https://apps.apple.com/app/id6834975685", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "HaruCutは無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。2秒撮影、つなぐ、字幕、タイムスタンプ、1080p保存は無料です。長い撮影やデコ機能は買い切りのPROで使えます。"}}, {"@type": "Question", "name": "PROはサブスクリプションですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。一度の支払いでずっと使えます。同じApple Accountで購入を復元できます。"}}, {"@type": "Question", "name": "動画はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "iPhoneの中だけです。アップロードはされず、アカウントもありません。写真アプリにも保存できます。"}}, {"@type": "Question", "name": "Android版はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "Google Playで準備中です。公開したらこのページでお知らせします。"}}]}]</script>
 <style>
-:root{--bg:#fff8f1;--ink:#2b2420;--muted:#7a6d64;--accent:#ff8a65;--accent2:#ffb48a;--card:#fff;--line:#f0e2d6}
-@media (prefers-color-scheme:dark){:root{--bg:#141110;--ink:#f4ede6;--muted:#a99c92;--card:#1f1a18;--line:#2e2724}}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","PingFang SC","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--accent)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none}
-.brand img{width:36px;height:36px;border-radius:9px}
-.langs a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:12px}.langs a[aria-current]{color:var(--ink);font-weight:700}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 64px}
-.hero h1{font-size:clamp(34px,5.2vw,56px);line-height:1.18;margin:0 0 18px;letter-spacing:-.02em;word-break:keep-all}
-.hero p{font-size:19px;color:var(--muted);margin:0 0 28px;word-break:keep-all}
-.cta{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);padding:15px 24px;border-radius:14px;font-weight:700;text-decoration:none;font-size:17px}
-.cta svg{width:20px;height:20px;fill:currentColor}
-.note{font-size:14px;color:var(--muted);margin-top:12px}
-.hero .phone{justify-self:center;width:min(320px,80vw);border-radius:28px;box-shadow:0 30px 60px -20px rgba(80,40,20,.35)}
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(26px,3.4vw,34px);margin:0 0 28px;letter-spacing:-.01em;word-break:keep-all}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
-.steps div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.steps h3{margin:0 0 6px;font-size:19px}.steps h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent2);color:#2b2420;font-size:15px;margin-right:10px}
-.steps p,.feats p{margin:0;color:var(--muted);font-size:16px;word-break:keep-all}
+:root{--bg:#fffaf4;--bg2:#fff1e6;--ink:#2a211d;--muted:#7b6c62;--accent:#ff7f57;--peach:#ffb48a;--pink:#ffc9c0;--card:#ffffff;--line:rgba(80,50,30,.10);--shadow:0 30px 70px -30px rgba(120,60,30,.35)}
+@media (prefers-color-scheme:dark){:root{--bg:#121010;--bg2:#1b1614;--ink:#f6efe8;--muted:#a89a90;--card:#1e1917;--line:rgba(255,235,220,.09);--shadow:0 30px 70px -30px rgba(0,0,0,.7)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","PingFang SC","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--accent)}img{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.ic{width:22px;height:22px;flex:none}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;transition:background .3s,box-shadow .3s}
+.nav.scrolled{background:color-mix(in srgb,var(--bg) 78%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(16px);backdrop-filter:saturate(1.6) blur(16px);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;letter-spacing:-.01em;margin-right:auto}
+.brand img{width:34px;height:34px;border-radius:9px;box-shadow:0 2px 8px rgba(255,127,87,.3)}
+.langs{display:flex;gap:2px}.langs a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 9px;border-radius:8px;transition:background .2s,color .2s}
+.langs a:hover{background:var(--line);color:var(--ink)}.langs a[aria-current]{color:var(--ink);font-weight:700}
+.langs .s{display:none}
+.nav-cta{background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;transition:transform .2s}
+.nav-cta:hover{transform:translateY(-1px)}
+/* hero */
+.hero{position:relative;padding:40px 0 96px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none;z-index:-1}
+.b1{width:520px;height:520px;background:var(--peach);top:-120px;right:-80px;animation:drift 18s ease-in-out infinite alternate}
+.b2{width:420px;height:420px;background:var(--pink);bottom:-120px;left:-120px;animation:drift 22s ease-in-out infinite alternate-reverse}
+@media (prefers-color-scheme:dark){.blob{opacity:.18}}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 11%,transparent);padding:6px 12px;border-radius:999px;margin-bottom:22px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(38px,4.6vw,58px);line-height:1.12;margin:0 0 22px;letter-spacing:-.035em;font-weight:800;word-break:keep-all}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}h1 .ln>span{display:inline-block}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--muted);margin:0 0 32px;max-width:34em;word-break:keep-all}
+.cta{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);padding:16px 26px 16px 22px;border-radius:16px;font-weight:700;text-decoration:none;font-size:17px;box-shadow:0 14px 30px -14px rgba(42,33,29,.6);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 20px 40px -16px rgba(42,33,29,.6)}
+.cta .apple{width:22px;height:22px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+.art{position:relative;justify-self:center;padding:20px 70px}
+/* device */
+.device{--w:300px;position:relative;width:var(--w);aspect-ratio:968/2139;padding:calc(var(--w)*.032);border-radius:calc(var(--w)*.165);background:linear-gradient(145deg,#3b322d,#0d0a09 40%,#1c1715);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),var(--shadow)}
+.device .scr{position:relative;width:100%;height:100%;border-radius:calc(var(--w)*.135);overflow:hidden;background:#000}
+.device .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .device{--w:min(300px,62vw)}
+.hero .scr img{opacity:0;transform:scale(1.04);transition:opacity 1.1s ease,transform 4s ease}.hero .scr img.on{opacity:1;transform:none}
+.float{animation:float 7s ease-in-out infinite}
+.pill{position:absolute;z-index:2;display:flex;align-items:center;gap:8px;padding:10px 15px;border-radius:999px;background:var(--card);color:var(--ink);font-weight:700;font-size:14px;white-space:nowrap;box-shadow:0 14px 34px -14px rgba(90,45,20,.4),0 0 0 1px var(--line);animation:pin .7s cubic-bezier(.2,.9,.3,1.2) both,bob 6s ease-in-out infinite}
+.pill .ic{width:17px;height:17px;color:var(--accent)}
+.p1{top:14%;left:0;animation-delay:.9s,1.6s}.p2{top:46%;right:0;animation-delay:1.1s,2.4s}.p3{bottom:12%;left:6%;animation-delay:1.3s,3.2s}
+.rec{width:9px;height:9px;border-radius:50%;background:#ff4b4b;box-shadow:0 0 0 0 rgba(255,75,75,.6);animation:rec 1.4s ease-out infinite}
+/* sections */
+section{padding:96px 0}
+.kicker{font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.02em;margin:0 0 10px}
+h2{font-size:clamp(30px,3.8vw,46px);line-height:1.18;margin:0 0 40px;letter-spacing:-.03em;font-weight:800;word-break:keep-all}
+/* demo */
+.demo{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{position:relative;padding:20px 22px 20px 70px;border-radius:20px;border:1px solid var(--line);background:var(--card);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .45s,opacity .45s;opacity:.55}
+.steps li.act{opacity:1;transform:translateX(6px);border-color:color-mix(in srgb,var(--accent) 45%,transparent);box-shadow:0 18px 40px -24px rgba(255,127,87,.55)}
+.steps .n{position:absolute;left:20px;top:20px;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-weight:800;font-size:15px;background:var(--bg2);color:var(--muted);transition:background .45s,color .45s}
+.steps li.act .n{background:var(--accent);color:#fff}
+.steps h3{margin:0 0 4px;font-size:19px}.steps p{margin:0;color:var(--muted);font-size:15.5px;word-break:keep-all}
+.stage{position:relative;font-size:clamp(9.5px,3.3vw,18px);width:25em;height:27em;margin:0 auto;border-radius:1.8em;background:radial-gradient(120% 80% at 50% 0%,#2a211d,#120e0c);box-shadow:var(--shadow);overflow:hidden;color:#fff}
+.stage::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:1.4em 1.4em}
+.tile{position:absolute;width:6em;height:10.667em;left:calc(2.625em + var(--c)*6.875em);top:calc(3.6em + var(--r)*11.5em);border-radius:.8em;overflow:hidden;background:#000;box-shadow:0 .6em 1.4em -.6em rgba(0,0,0,.6);
+transition:opacity .45s ease,transform .55s cubic-bezier(.3,1.5,.5,1),left .85s cubic-bezier(.7,0,.2,1),top .85s cubic-bezier(.7,0,.2,1),width .85s cubic-bezier(.7,0,.2,1),height .85s cubic-bezier(.7,0,.2,1),border-radius .85s}
+.tile img{width:100%;height:100%;object-fit:cover}
+.stage[data-p=reset] .tile{opacity:0;transform:scale(.8);transition:opacity .35s,transform .35s,left 0s .4s,top 0s .4s,width 0s .4s,height 0s .4s,border-radius 0s .4s}
+.stage[data-p=shoot] .tile{opacity:0;transform:scale(.6)}
+.stage[data-p=shoot] .tile.shot{opacity:1;transform:none}
+.stage[data-p=join] .tile,.stage[data-p=play] .tile{left:calc(1.1em + var(--i)*3.8em);top:9.6em;width:3.8em;height:6.756em;border-radius:0;transition-delay:calc(var(--i)*45ms)}
+.stage[data-p=join] .tile.first,.stage[data-p=play] .tile.first{border-radius:.7em 0 0 .7em}
+.stage[data-p=join] .tile.last,.stage[data-p=play] .tile.last{border-radius:0 .7em .7em 0}
+.chip{position:absolute;left:50%;display:flex;align-items:center;gap:.5em;padding:.5em .95em;border-radius:99em;font-size:.82em;font-weight:700;white-space:nowrap;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transform:translate(-50%,.6em);opacity:0;transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.chip .ic{width:1.2em;height:1.2em}
+.chip.top{top:1.2em}.chip.bot{top:22.4em}/* chip 글자 크기 .82em 기준 */
+.stage[data-p=shoot] .c-rec,.stage[data-p=collect] .c-day,.stage[data-p=join] .c-strip,.stage[data-p=play] .c-strip{opacity:1;transform:translate(-50%,0)}
+.c-strip{background:var(--accent)}
+.head{position:absolute;top:8.9em;left:1.1em;width:2px;height:8.2em;background:#fff;border-radius:2px;box-shadow:0 0 .6em rgba(255,255,255,.8);opacity:0}
+.head::before{content:"";position:absolute;top:-.35em;left:-.32em;width:.75em;height:.75em;border-radius:50%;background:#fff}
+.stage[data-p=play] .head{opacity:1;left:23.9em;transition:left 3s linear,opacity .3s}
+.bar{position:absolute;top:17em;left:1.1em;width:22.8em;height:.3em;border-radius:1em;background:rgba(255,255,255,.15);opacity:0;transition:opacity .4s}
+.bar i{display:block;height:100%;width:0;border-radius:inherit;background:var(--accent)}
+.stage[data-p=join] .bar,.stage[data-p=play] .bar{opacity:1}
+.stage[data-p=play] .bar i{width:100%;transition:width 3s linear}
+/* features */
 .feats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.feats div{padding:6px 0}.feats .i{font-size:28px}.feats h3{margin:6px 0 4px;font-size:18px}
-.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
-.shots img{flex:0 0 auto;width:220px;height:auto;border-radius:20px;scroll-snap-align:start;border:1px solid var(--line)}
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.plans div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-.plans .pro{border:2px solid var(--accent)}
-.plans h3{margin:0 0 10px}.plans ul{margin:0;padding-left:20px}.plans li{margin:4px 0}
-details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:700;font-size:18px}details p{color:var(--muted);margin:10px 0 0}
-.final{text-align:center}
-footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}footer a{color:var(--muted);margin-right:16px}
-@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:16px}.hero .phone{width:min(260px,70vw)}.steps,.feats,.plans{grid-template-columns:1fr}.langs a{margin-left:8px}}
+.feat{padding:28px;border-radius:24px;background:var(--card);border:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feat .ib{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);margin-bottom:18px}
+.feat .ib .ic{width:24px;height:24px}
+.feat h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}.feat p{margin:0;color:var(--muted);font-size:15.5px;word-break:keep-all}
+/* gallery */
+.gal{background:var(--bg2)}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);padding:10px 0 40px}
+.track{display:flex;gap:32px;width:max-content;animation:scroll 55s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track .device{--w:236px}
+/* plans */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:860px}
+.plan{padding:30px;border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.plan.pro{position:relative;border:none;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,var(--accent),var(--peach),#ff9fb0) border-box;border:2px solid transparent}
+.plan h3{margin:0 0 16px;font-size:20px}.plan ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plan li{display:flex;gap:10px;align-items:flex-start}.plan li .ic{width:20px;height:20px;color:var(--accent);margin-top:3px}
+/* faq */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-weight:700;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary .ic{color:var(--muted);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+details[open] summary .ic{transform:rotate(45deg);color:var(--accent)}
+details p{margin:0 0 22px;color:var(--muted);word-break:keep-all}
+details[open] p{animation:fadein .45s ease}
+/* final */
+.final{padding:40px 0 100px}
+.band{position:relative;overflow:hidden;text-align:center;border-radius:36px;padding:80px 24px;background:linear-gradient(120deg,#ffb48a,#ff9b7a,#ffc2b4,#ffb48a);background-size:300% 300%;animation:grad 14s ease infinite;color:#2a211d}
+.band h2{margin:0 0 30px}.band .cta{background:#2a211d;color:#fff8f1}
+.band img{width:76px;height:76px;border-radius:20px;margin:0 auto 22px;box-shadow:0 14px 30px -12px rgba(120,50,20,.5)}
+footer{padding:30px 0 50px;color:var(--muted);font-size:14px}footer .wrap{display:flex;gap:18px;flex-wrap:wrap}footer a{color:var(--muted)}footer span{margin-left:auto}
+/* motion */
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes bob{50%{transform:translateY(-7px)}}
+@keyframes pin{from{opacity:0;transform:translateY(14px) scale(.9)}}
+@keyframes rec{70%{box-shadow:0 0 0 8px rgba(255,75,75,0)}100%{box-shadow:0 0 0 0 rgba(255,75,75,0)}}
+@keyframes drift{to{transform:translate(-60px,50px) scale(1.12)}}
+@keyframes scroll{to{transform:translateX(calc(-50% - 16px))}}
+@keyframes grad{50%{background-position:100% 50%}}
+@keyframes fadein{from{opacity:0;transform:translateY(-6px)}}
+@keyframes up{from{transform:translateY(110%)}to{transform:none}}
+html.js h1 .ln>span{transform:translateY(110%);animation:up .95s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.12s + var(--l)*.12s)}
+html.js .rv{opacity:0;transform:translateY(32px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--d,0)*90ms)}
+html.js .rv.in{opacity:1;transform:none}
+@media (max-width:880px){
+.hero .wrap,.demo{grid-template-columns:1fr}.hero{padding-top:16px}.art{padding:16px 40px 0}
+.feats{grid-template-columns:1fr 1fr}.plans{grid-template-columns:1fr}
+.demo .steps{order:2}
+}
+@media (max-width:600px){
+.wrap{padding:0 18px}.langs .f{display:none}.langs .s{display:inline}.langs a{padding:6px 6px;font-size:13px}.nav-cta{display:none}
+section{padding:72px 0}.feats{grid-template-columns:1fr}.feat{padding:22px}
+.art{padding:16px 28px 0}.pill{font-size:12px;padding:8px 12px}.p1{left:-4px}.p2{right:-4px}.p3{left:2%}
+.track .device{--w:190px}.band{padding:60px 20px;border-radius:28px}.cta{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.js .rv{opacity:1;transform:none}html.js h1 .ln>span{transform:none}
+.marquee{overflow-x:auto}.hero .scr img.on{transform:none}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="top"><a class="brand" href="../ja/"><img src="../img/icon-180.png" width="36" height="36" alt="">HaruCut</a><nav class="langs" aria-label="Language"><a href="../" lang="ko">한국어</a><a href="../en/" lang="en">English</a><a href="../ja/" lang="ja" aria-current="page">日本語</a><a href="../zh/" lang="zh-Hans">简体中文</a></nav></header>
+<header class="nav"><div class="wrap"><a class="brand" href="../ja/"><img src="../img/icon-180.png" width="34" height="34" alt="">HaruCut</a><nav class="langs" aria-label="Language"><a href="../" lang="ko" hreflang="ko"><span class="f">한국어</span><span class="s">KO</span></a><a href="../en/" lang="en" hreflang="en"><span class="f">English</span><span class="s">EN</span></a><a href="../ja/" lang="ja" hreflang="ja" aria-current="page"><span class="f">日本語</span><span class="s">JA</span></a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans"><span class="f">简体中文</span><span class="s">中文</span></a></nav><a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6834975685?pt=128258785&amp;ct=site_nav_ja&amp;mt=8">ダウンロード</a></div></header>
 <main>
-<div class="hero"><div><h1>シャッター1回で2秒。<br>1日がVlogになる。</h1><p>短く撮ると日付ごとに自動で集まり、ボタンひとつで1本の動画に。撮影時刻が残るタイムスタンプで、今日を動画日記に。</p><a class="cta" href="https://apps.apple.com/app/apple-store/id6834975685?pt=128258785&amp;ct=site_ja&amp;mt=8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.68-.92 2.68.97.07 1.96-.49 2.56-1.23z"/></svg>App Storeで無料ダウンロード</a><div class="note">Android版はGoogle Playで準備中です</div></div>
-<img class="phone" src="../img/ja-01.jpg" width="440" height="956" alt="HaruCut"></div>
-<section><h2>使い方</h2><div class="steps"><div><h3>撮る</h3><p>シャッターを押すと2秒だけ撮影。迷わず気軽に。ロック画面のウィジェットからすぐ開けます。</p></div><div><h3>集まる</h3><p>撮ったクリップは日付ごとに自動で集まります。整理は不要。</p></div><div><h3>1本にする</h3><p>「1本にする」をタップすると撮った順につながります。字幕とタイムスタンプを入れて保存するだけ。</p></div></div></section>
-<section><h2>できること</h2><div class="feats"><div><div class="i" aria-hidden="true">🕘</div><h3>タイムスタンプ</h3><p>撮影した時刻と日付がそのまま残ります。日付の言語は韓国語・英語・日本語・中国語から選べます。</p></div><div><div class="i" aria-hidden="true">📅</div><h3>日付ごとに自動整理</h3><p>旅行、デート、育児、ペット…1日ごとにまとまるので後から探しやすい。</p></div><div><div class="i" aria-hidden="true">✂️</div><h3>かんたん編集</h3><p>トリミング、並べ替え、分割、シーンごとの字幕。アルバムの動画やLive Photoも読み込めます。</p></div><div><div class="i" aria-hidden="true">👟</div><h3>その日の記録ステッカー</h3><p>歩数や心拍数などヘルスケアの記録をステッカーに。（PRO）</p></div><div><div class="i" aria-hidden="true">🎵</div><h3>BGMと効果音</h3><p>BGM 34曲、効果音46種類、自分の音楽も。（PRO）</p></div><div><div class="i" aria-hidden="true">🔒</div><h3>データはiPhoneの中だけ</h3><p>登録もログインも不要。動画がiPhoneの外に出ることはありません。</p></div></div></section>
-<section><h2>アプリ画面</h2><div class="shots"><img src="../img/ja-01.jpg" width="440" height="956" loading="lazy" alt="HaruCut アプリ画面 1"><img src="../img/ja-02.jpg" width="440" height="956" loading="lazy" alt="HaruCut アプリ画面 2"><img src="../img/ja-03.jpg" width="440" height="956" loading="lazy" alt="HaruCut アプリ画面 3"><img src="../img/ja-04.jpg" width="440" height="956" loading="lazy" alt="HaruCut アプリ画面 4"><img src="../img/ja-05.jpg" width="440" height="956" loading="lazy" alt="HaruCut アプリ画面 5"><img src="../img/ja-06.jpg" width="440" height="956" loading="lazy" alt="HaruCut アプリ画面 6"></div></section>
-<section><h2>無料で始めて、必要ならPRO</h2><div class="plans"><div><h3>無料</h3><ul><li>2秒撮影</li><li>つなぐ・トリミング</li><li>字幕・タイムスタンプ</li><li>9:16 · 1080p保存</li></ul></div><div class="pro"><h3>PRO（買い切り）</h3><ul><li>3・5・10・30秒撮影、4K・60fps</li><li>レイアウト・デュアル・連続・タイマー</li><li>ステッカー・音楽・効果音・フィルターすべて</li><li>サブスクなし、買い切り</li></ul></div></div></section>
-<section><h2>よくある質問</h2><details><summary>HaruCutは無料ですか？</summary><p>はい。2秒撮影、つなぐ、字幕、タイムスタンプ、1080p保存は無料です。長い撮影やデコ機能は買い切りのPROで使えます。</p></details><details><summary>PROはサブスクリプションですか？</summary><p>いいえ。一度の支払いでずっと使えます。同じApple Accountで購入を復元できます。</p></details><details><summary>動画はどこに保存されますか？</summary><p>iPhoneの中だけです。アップロードはされず、アカウントもありません。写真アプリにも保存できます。</p></details><details><summary>Android版はありますか？</summary><p>Google Playで準備中です。公開したらこのページでお知らせします。</p></details></section>
-<section class="final"><a class="cta" href="https://apps.apple.com/app/apple-store/id6834975685?pt=128258785&amp;ct=site_ja&amp;mt=8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.68-.92 2.68.97.07 1.96-.49 2.56-1.23z"/></svg>App Storeで無料ダウンロード</a></section>
+<div class="hero"><div class="blob b1"></div><div class="blob b2"></div><div class="wrap">
+<div><div class="eyebrow rv"><i></i>2秒Vlogカメラ</div><h1><span class="ln"><span style="--l:0">シャッター1回で2秒。</span></span><span class="ln"><span style="--l:1">1日がVlogになる。</span></span></h1><p class="lead rv" style="--d:3">短く撮ると日付ごとに自動で集まり、ボタンひとつで1本の動画に。撮影時刻が残るタイムスタンプで、今日を動画日記に。</p><div class="rv" style="--d:4"><a class="cta" href="https://apps.apple.com/app/apple-store/id6834975685?pt=128258785&amp;ct=site_ja&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.68-.92 2.68.97.07 1.96-.49 2.56-1.23z"/></svg>App Storeで無料ダウンロード</a><div class="note">Android版はGoogle Playで準備中です</div></div></div>
+<div class="art"><div class="float"><div class="device"><div class="scr"><img src="../img/ja-01.webp" width="860" height="1900" alt="HaruCut アプリ画面 1" class="on" fetchpriority="high" decoding="async"><img src="../img/ja-02.webp" width="860" height="1900" alt="HaruCut アプリ画面 2" loading="lazy" decoding="async"><img src="../img/ja-03.webp" width="860" height="1900" alt="HaruCut アプリ画面 3" loading="lazy" decoding="async"><img src="../img/ja-04.webp" width="860" height="1900" alt="HaruCut アプリ画面 4" loading="lazy" decoding="async"></div></div></div>
+<div class="pill p1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>08:30 · 11月16日</div><div class="pill p2"><span class="rec"></span>REC 2.0s</div><div class="pill p3"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M8 5v14M16 5v14M3.5 9.5H8M3.5 14.5H8M16 9.5h4.5M16 14.5h4.5"/></svg>6カット · 12秒</div></div>
+</div></div>
+<section id="how"><div class="wrap"><h2 class="rv">使い方</h2><div class="demo"><ol class="steps rv"><li class="act"><span class="n">1</span><h3>撮る</h3><p>シャッターを押すと2秒だけ撮影。迷わず気軽に。ロック画面のウィジェットからすぐ開けます。</p></li><li><span class="n">2</span><h3>集まる</h3><p>撮ったクリップは日付ごとに自動で集まります。整理は不要。</p></li><li><span class="n">3</span><h3>1本にする</h3><p>「1本にする」をタップすると撮った順につながります。字幕とタイムスタンプを入れて保存するだけ。</p></li></ol>
+<div class="stage rv" data-p="collect" role="img" aria-label="使い方"><div class="tile first" style="--i:0;--c:0;--r:0"><img src="../img/clip-1.webp" width="404" height="722" alt="" loading="lazy" decoding="async"></div><div class="tile" style="--i:1;--c:1;--r:0"><img src="../img/clip-2.webp" width="404" height="722" alt="" loading="lazy" decoding="async"></div><div class="tile" style="--i:2;--c:2;--r:0"><img src="../img/clip-3.webp" width="404" height="722" alt="" loading="lazy" decoding="async"></div><div class="tile" style="--i:3;--c:0;--r:1"><img src="../img/clip-4.webp" width="404" height="722" alt="" loading="lazy" decoding="async"></div><div class="tile" style="--i:4;--c:1;--r:1"><img src="../img/clip-5.webp" width="404" height="722" alt="" loading="lazy" decoding="async"></div><div class="tile last" style="--i:5;--c:2;--r:1"><img src="../img/clip-6.webp" width="404" height="722" alt="" loading="lazy" decoding="async"></div><div class="bar"><i></i></div><div class="head"></div>
+<div class="chip top c-rec"><span class="rec"></span>REC 2.0s</div><div class="chip top c-day"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h2M14 14h2M8 17h2"/></svg>11月16日 月曜日 · 6カット</div><div class="chip bot c-strip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="none"/></svg>1本完成 · 0:12</div></div>
+</div></div></section>
+<section><div class="wrap"><h2 class="rv">できること</h2><div class="feats"><div class="feat rv" style="--d:0"><div class="ib"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div><h3>タイムスタンプ</h3><p>撮影した時刻と日付がそのまま残ります。日付の言語は韓国語・英語・日本語・中国語から選べます。</p></div><div class="feat rv" style="--d:1"><div class="ib"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h2M14 14h2M8 17h2"/></svg></div><h3>日付ごとに自動整理</h3><p>旅行、デート、育児、ペット…1日ごとにまとまるので後から探しやすい。</p></div><div class="feat rv" style="--d:2"><div class="ib"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.5" cy="7" r="2.5"/><circle cx="6.5" cy="17" r="2.5"/><path d="M8.6 8.4 19.5 18M8.6 15.6 19.5 6"/></svg></div><h3>かんたん編集</h3><p>トリミング、並べ替え、分割、シーンごとの字幕。アルバムの動画やLive Photoも読み込めます。</p></div><div class="feat rv" style="--d:0"><div class="ib"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.2-5 4.2 10 2.2-5H21"/></svg></div><h3>その日の記録ステッカー</h3><p>歩数や心拍数などヘルスケアの記録をステッカーに。（PRO）</p></div><div class="feat rv" style="--d:1"><div class="ib"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17.5V6l10.5-2v11.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17" cy="15.5" r="2.5"/></svg></div><h3>BGMと効果音</h3><p>BGM 34曲、効果音46種類、自分の音楽も。（PRO）</p></div><div class="feat rv" style="--d:2"><div class="ib"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2"/></svg></div><h3>データはiPhoneの中だけ</h3><p>登録もログインも不要。動画がiPhoneの外に出ることはありません。</p></div></div></div></section>
+<section class="gal"><div class="wrap"><h2 class="rv">アプリ画面</h2></div><div class="marquee"><div class="track"><div class="device"><div class="scr"><img src="../img/ja-01.webp" width="860" height="1900" alt="HaruCut アプリ画面 1" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-02.webp" width="860" height="1900" alt="HaruCut アプリ画面 2" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-03.webp" width="860" height="1900" alt="HaruCut アプリ画面 3" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-04.webp" width="860" height="1900" alt="HaruCut アプリ画面 4" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-05.webp" width="860" height="1900" alt="HaruCut アプリ画面 5" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-06.webp" width="860" height="1900" alt="HaruCut アプリ画面 6" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-01.webp" width="860" height="1900" aria-hidden="true" alt="HaruCut アプリ画面 1" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-02.webp" width="860" height="1900" aria-hidden="true" alt="HaruCut アプリ画面 2" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-03.webp" width="860" height="1900" aria-hidden="true" alt="HaruCut アプリ画面 3" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-04.webp" width="860" height="1900" aria-hidden="true" alt="HaruCut アプリ画面 4" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-05.webp" width="860" height="1900" aria-hidden="true" alt="HaruCut アプリ画面 5" loading="lazy" decoding="async"></div></div><div class="device"><div class="scr"><img src="../img/ja-06.webp" width="860" height="1900" aria-hidden="true" alt="HaruCut アプリ画面 6" loading="lazy" decoding="async"></div></div></div></div></section>
+<section><div class="wrap"><h2 class="rv">無料で始めて、必要ならPRO</h2><div class="plans"><div class="plan rv"><h3>無料</h3><ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>2秒撮影</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>つなぐ・トリミング</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>字幕・タイムスタンプ</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>9:16 · 1080p保存</span></li></ul></div><div class="plan pro rv" style="--d:1"><h3>PRO（買い切り）</h3><ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>3・5・10・30秒撮影、4K・60fps</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>レイアウト・デュアル・連続・タイマー</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>ステッカー・音楽・効果音・フィルターすべて</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>サブスクなし、買い切り</span></li></ul></div></div></div></section>
+<section><div class="wrap"><h2 class="rv">よくある質問</h2><div class="faq rv"><details><summary>HaruCutは無料ですか？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>はい。2秒撮影、つなぐ、字幕、タイムスタンプ、1080p保存は無料です。長い撮影やデコ機能は買い切りのPROで使えます。</p></details><details><summary>PROはサブスクリプションですか？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>いいえ。一度の支払いでずっと使えます。同じApple Accountで購入を復元できます。</p></details><details><summary>動画はどこに保存されますか？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>iPhoneの中だけです。アップロードはされず、アカウントもありません。写真アプリにも保存できます。</p></details><details><summary>Android版はありますか？<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Google Playで準備中です。公開したらこのページでお知らせします。</p></details></div></div></section>
+<div class="final"><div class="wrap"><div class="band rv"><img src="../img/icon-180.png" width="76" height="76" alt=""><h2>今日の最初の2秒を、<br>いま残そう。</h2><a class="cta" href="https://apps.apple.com/app/apple-store/id6834975685?pt=128258785&amp;ct=site_ja&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.68-.92 2.68.97.07 1.96-.49 2.56-1.23z"/></svg>App Storeで無料ダウンロード</a></div></div></div>
 </main>
-<footer><a href="../support.html#ja">サポート</a><a href="../privacy.html#ja">プライバシーポリシー</a><span>© 2026 HaruCut</span></footer>
-</div>
+<footer><div class="wrap"><a href="../support.html#ja">サポート</a><a href="../privacy.html#ja">プライバシーポリシー</a><span>© 2026 HaruCut</span></div></footer>
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var nav=document.querySelector('.nav');
+function sc(){nav.classList.toggle('scrolled',scrollY>8)}addEventListener('scroll',sc,{passive:true});sc();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+if(rm)return;
+var imgs=[].slice.call(document.querySelectorAll('.hero .scr img')),k=0;
+if(imgs.length>1)setInterval(function(){imgs[k].classList.remove('on');k=(k+1)%imgs.length;imgs[k].classList.add('on')},3200);
+var st=document.querySelector('.stage');if(!st)return;
+var tiles=[].slice.call(st.querySelectorAll('.tile')),steps=[].slice.call(document.querySelectorAll('.steps li'));
+var P=[['reset',500,-1],['shoot',3100,0],['collect',1700,1],['join',1300,2],['play',3300,2]],i=0,t=null,on=false;
+function go(){var p=P[i];st.dataset.p=p[0];
+ if(p[0]==='reset')tiles.forEach(function(x){x.classList.remove('shot')});
+ if(p[0]==='shoot')tiles.forEach(function(x,j){setTimeout(function(){if(st.dataset.p==='shoot')x.classList.add('shot')},120+j*430)});
+ if(p[0]!=='reset'&&p[0]!=='shoot')tiles.forEach(function(x){x.classList.add('shot')});
+ if(p[2]>=0)steps.forEach(function(s,j){s.classList.toggle('act',j===p[2])});
+ t=setTimeout(function(){i=(i+1)%P.length;if(on)go()},p[1])}
+new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!on){on=true;i=0;go()}else if(!v&&on){on=false;clearTimeout(t)}},{threshold:.35}).observe(st);
+})();
+</script>
 </body>
 </html>
